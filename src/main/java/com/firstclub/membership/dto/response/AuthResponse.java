@@ -1,0 +1,14 @@
+package com.firstclub.membership.dto.response;
+
+import lombok.Builder;
+import lombok.Data;
+
+@Data
+@Builder
+public class AuthResponse {
+    private String token;
+    private String userId;
+    private String email;
+    private String name;
+    private String message;
+}
